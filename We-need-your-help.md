@@ -21,3 +21,10 @@ Remind that we make this for everyone. Everything will be open. Anyone can share
 	
 	Trainer
 	    We need to tell user, this is a good thing.
+
+	Pilot Users
+		We need users that interest on sensing the world,
+		and use the information to solve the exist problems.
+		
+		The pilot users who like to share the need to us from user perspective 
+		that help us to bring a better design.
